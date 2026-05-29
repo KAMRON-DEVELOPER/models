@@ -9,6 +9,7 @@
 | Gemini 3.1 Pro Preview                        | February, 2026 | 1000k                   |               | 54%                 | 77%                             | 50%                    | 73%                    | 57.2 / 55.5 / 59.1                    |
 | Sonnet 4.6 (Adaptive Reasoning, Max Effort)   | February, 2026 | 1000k                   |               | 53%                 | 57%                             | 54%                    | 71%                    | 51.7 / 50.9 / 63.0                    |
 | GPT-5.5 (low)                                 | April, 2026    | 922k                    |               | 52%                 | 64%                             | 14%                    | 72%                    | 50.8 / 52.1 / 59.0                    |
+| GPT-5.5 (Non-reasoning)                       | April, 2026    | 922k                    |               | 49%                 | 46%                             | 9%                     | 56%                    | 40.9 / 48.6 / 50.2                    |
 | Opus 4.6 (Non-reasoning, High Effort)         | February, 2026 | 1000k                   |               | 48%                 | 45%                             | 24%                    | 58%                    | 46.5 / 47.6 / 64.2                    |
 | Opus 4.6 (Adaptive Reasoning, Max Effort)     | February, 2026 | 1000k                   |               | 46%                 | 53%                             | 39%                    | 71%                    | 52.9 / 48.1 / 67.7                    |
 | Gemini 3.5 Flash (minimal)                    | May, 2026      | 1000k                   |               | 46%                 | 47%                             | 27%                    | 53%                    | 43.3 / 47.1 / 51.0                    |
@@ -25,6 +26,7 @@
 | Gemini 3 Flash Preview (Reasoning)            | December, 2025 | 1000k                   |               | 39%                 | 76%                             | 8%                     | 66%                    | 46.4 / 42.6 / 49.7                    |
 | Kimi K2.6 (Non-reasoning)                     | April, 2026    | 256k                    | 1000B, 32B    | 38%                 | 44%                             | 57%                    | 33%                    | 42.9 / 38.4 / 31.2                    |
 | GLM-5.1 (Non-reasoning)                       | April, 2026    | 200k                    | 744B, 40B     | 36%                 | 52%                             | 37%                    | 44%                    | 43.8 / 35.8 / 66.0                    |
+| MiMo-V2.5-Pro (Non-reasoning)                 | April, 2026    | 1000k                   | 1023B, 42B    | 36%                 | 43%                             | 11%                    | 35%                    | 35.6 / 36.8 / 50.8                    |
 | MiniMax-M2.5                                  | February, 2026 | 205k                    | 230B, 10B     | 35%                 | 72%                             | 11%                    | 66%                    | 41.9 / 37.4 / 55.6                    |
 | GPT-5 mini (high)                             | August, 2025   | 400k                    |               | 33%                 | 75%                             | 46%                    | 68%                    | 41.2 / 35.3 / 45.5                    |
 | DeepSeek V4 Flash (Non-reasoning)             | April, 2026    | 1000k                   | 284B, 13B     | 34%                 | 47%                             | 5%                     | 33%                    | 36.5 / 35.2 / 61.3                    |
@@ -36,6 +38,8 @@
 | Trinity Large Thinking                        | April, 2026    | 512k                    | 399B, 13B     | 23%                 | 56%                             | nhr                    | lcr                    | 31.9 / 27.2 / 42.6                    |
 | Qwen3 Coder 480B A35B Instruct                | July, 2025     | 262k                    | 480B, 35B     | 19%                 | 40%                             | nhr                    | lcr                    | 24.8 / 24.6 / 18.3                    |
 | Llama 3.3 Instruct 70B                        | December, 2024 | 262k                    | 70B           | 3%                  | 47%                             | nhr                    | lcr                    | 14.5 / 10.7 / 9.1                     |
+
+## My Conclusion
 
 ## Offers
 
